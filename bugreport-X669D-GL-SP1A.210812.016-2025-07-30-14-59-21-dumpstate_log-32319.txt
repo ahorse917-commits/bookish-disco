@@ -1,0 +1,611 @@
+Module metadata package name: com.google.android.modulemetadata
+Duration of 'DUMPSYS CRITICAL': 0.76s
+*** command 'perfetto --save-for-bugreport' failed: exit code 1
+Error: Tracing is not supported on user builds.
+Duration of 'EVENT LOG': 0.16s
+Duration of 'STATS LOG': 0.02s
+Duration of 'RADIO LOG': 0.18s
+Start thread pool:1Adding dir /cache/recovery (recursive: 1)
+Adding dir /data/misc/recovery (recursive: 1)
+Adding dir /data/misc/update_engine_log (recursive: 1)
+Adding dir /data/misc/logd (recursive: 0)
+/data/misc/logd: No such file or directory
+Adding dir /data/misc/prereboot (recursive: 0)
+Unable to read link for /proc/32401/ns/mnt: No such file or directory
+Unable to read link for /proc/32403/ns/mnt: No such file or directory
+MOUNT INFO: 80 entries added to zip file
+Duration of 'LPDUMP': 1.11s
+Duration of 'DEVICE-MAPPER': 1.08s
+Adding dir /metadata/ota (recursive: 1)
+execvp on command 'iotop -n 1 -m 100' failed (error: No such file or directory)
+*** command 'iotop -n 1 -m 100' failed: exit code 1
+Duration of 'Dmabuf dump': 0.92s
+Duration of 'DUMP TRACES': 40.20s
+Duration of 'Wait for DUMP TRACES': 36.29s
+shutdown thread poolStart thread pool:2section 1000 status 1
+Warning: Skipping "android.frameworks.cameraservice.service@2.0::ICameraService/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.frameworks.cameraservice.service@2.1::ICameraService/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.frameworks.cameraservice.service@2.2::ICameraService/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.frameworks.displayservice@1.0::IDisplayService/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.frameworks.sensorservice@1.0::ISensorManager/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.audio.effect@7.0::IEffectsFactory/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.audio@7.0::IDevicesFactory/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.bluetooth.audio@2.0::IBluetoothAudioProvidersFactory/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.bluetooth.audio@2.1::IBluetoothAudioProvidersFactory/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.bluetooth@1.0::IBluetoothHci/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.bluetooth@1.1::IBluetoothHci/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.boot@1.0::IBootControl/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.boot@1.1::IBootControl/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.boot@1.2::IBootControl/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.broadcastradio@2.0::IBroadcastRadio/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.camera.provider@2.4::ICameraProvider/legacy/0": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.cas@1.0::IMediaCasService/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.cas@1.1::IMediaCasService/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.cas@1.2::IMediaCasService/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.0::ICryptoFactory/clearkey": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.0::ICryptoFactory/widevine": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.0::IDrmFactory/clearkey": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.0::IDrmFactory/widevine": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.1::ICryptoFactory/clearkey": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.1::ICryptoFactory/widevine": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.1::IDrmFactory/clearkey": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.1::IDrmFactory/widevine": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.2::ICryptoFactory/clearkey": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.2::ICryptoFactory/widevine": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.2::IDrmFactory/clearkey": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.2::IDrmFactory/widevine": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.3::ICryptoFactory/clearkey": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.3::ICryptoFactory/widevine": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.3::IDrmFactory/clearkey": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.3::IDrmFactory/widevine": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.4::ICryptoFactory/clearkey": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.4::ICryptoFactory/widevine": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.4::IDrmFactory/clearkey": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.drm@1.4::IDrmFactory/widevine": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.gatekeeper@1.0::IGatekeeper/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.graphics.composer@2.1::IComposer/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.health@2.0::IHealth/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.health@2.1::IHealth/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.media.c2@1.0::IComponentStore/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.media.c2@1.0::IComponentStore/software": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.media.c2@1.1::IComponentStore/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.media.c2@1.1::IComponentStore/software": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.media.c2@1.2::IComponentStore/software": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.media.omx@1.0::IOmx/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.media.omx@1.0::IOmxStore/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.nfc@1.0::INfc/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.nfc@1.1::INfc/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.nfc@1.2::INfc/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.oemlock@1.0::IOemLock/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio.config@1.0::IRadioConfig/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio.config@1.1::IRadioConfig/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio.config@1.3::IRadioConfig/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.0::IRadio/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.0::IRadio/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.0::ISap/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.0::ISap/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.1::IRadio/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.1::IRadio/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.1::ISap/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.1::ISap/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.2::IRadio/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.2::IRadio/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.2::ISap/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.2::ISap/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.3::IRadio/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.3::IRadio/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.4::IRadio/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.4::IRadio/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.5::IRadio/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.5::IRadio/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.6::IRadio/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.radio@1.6::IRadio/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.sensors@1.0::ISensors/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.usb@1.0::IUsb/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.usb@1.1::IUsb/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.wifi.supplicant@1.0::ISupplicant/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.wifi.supplicant@1.1::ISupplicant/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.wifi.supplicant@1.2::ISupplicant/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.wifi.supplicant@1.3::ISupplicant/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hardware.wifi.supplicant@1.4::ISupplicant/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hidl.allocator@1.0::IAllocator/ashmem": cannot be fetched from service manager (null)
+Warning: Skipping "android.hidl.base@1.0::IBase/ashmem": cannot be fetched from service manager (null)
+Warning: Skipping "android.hidl.base@1.0::IBase/clearkey": cannot be fetched from service manager (null)
+Warning: Skipping "android.hidl.base@1.0::IBase/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.hidl.base@1.0::IBase/internal/0": cannot be fetched from service manager (null)
+Warning: Skipping "android.hidl.base@1.0::IBase/legacy/0": cannot be fetched from service manager (null)
+Warning: Skipping "android.hidl.base@1.0::IBase/liteservice2": cannot be fetched from service manager (null)
+Warning: Skipping "android.hidl.base@1.0::IBase/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "android.hidl.base@1.0::IBase/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "android.hidl.base@1.0::IBase/software": cannot be fetched from service manager (null)
+Warning: Skipping "android.hidl.base@1.0::IBase/widevine": cannot be fetched from service manager (null)
+Warning: Skipping "android.hidl.token@1.0::ITokenManager/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.system.net.netd@1.0::INetd/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.system.net.netd@1.1::INetd/default": cannot be fetched from service manager (null)
+Warning: Skipping "android.system.wifi.keystore@1.0::IKeystore/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.goodix.hardware.biometrics.fingerprint@2.1::IGoodixFingerprintDaemon/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.nxp.nxpnfc@2.0::INxpNfc/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.nxp.nxpnfclegacy@1.0::INxpNfcLegacy/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.ai_engine@1.0::IAIEngineControl/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.algoservice@1.0::IAlgoService/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.boot@1.2::IBootControl/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.connmgr@1.0::IConnmgr/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.cplog_svc@1.0::ILogTransportInductor/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.cplog_svc@1.0::ISysLogControl/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.enhance@1.0::IEnhance/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.fingerprintmmi@1.0::IFingerprintmmi/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.gnss@2.1::IGnss/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.gnss@2.2::IGnss/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.log@1.0::ILogControl/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.network@1.0::INetworkControl/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.radio.ims@1.0::IImsRadio/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.radio.ims@1.0::IImsRadio/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.radio.ims@1.1::IImsRadio/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.radio.ims@1.1::IImsRadio/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.radio.lite@1.0::ILiteRadio/liteservice2": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.radio@1.0::IExtRadio/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.radio@1.0::IExtRadio/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.radio@1.1::IExtRadio/slot1": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.radio@1.1::IExtRadio/slot2": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.thermal@1.0::IExtThermal/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.thermal@2.0::IExtThermal/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.trusty@1.0::ITrustyClientProvider/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.sprd.hardware.wcn@1.0::IWcnVendorInterface/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.transsion.hardware.camera.imgalgoservice@1.0::IImgAlgoService/internal/0": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.transsion.hardware.tranlog@1.0::ITranLog/default": cannot be fetched from service manager (null)
+Warning: Skipping "vendor.transsion.hardware.tranlogconfig@1.0::ITranLogConfig/default": cannot be fetched from service manager (null)
+*** command 'lshal --all --types=all' failed: exit code 136
+android.frameworks.cameraservice.service@2.0::ICameraService/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.frameworks.cameraservice.service@2.0::ICameraService/default' failed: exit code 128
+android.frameworks.cameraservice.service@2.1::ICameraService/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.frameworks.cameraservice.service@2.1::ICameraService/default' failed: exit code 128
+android.frameworks.cameraservice.service@2.2::ICameraService/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.frameworks.cameraservice.service@2.2::ICameraService/default' failed: exit code 128
+android.frameworks.displayservice@1.0::IDisplayService/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.frameworks.displayservice@1.0::IDisplayService/default' failed: exit code 128
+android.frameworks.sensorservice@1.0::ISensorManager/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.frameworks.sensorservice@1.0::ISensorManager/default' failed: exit code 128
+android.hardware.audio.effect@7.0::IEffectsFactory/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.audio.effect@7.0::IEffectsFactory/default' failed: exit code 128
+android.hardware.audio@7.0::IDevicesFactory/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.audio@7.0::IDevicesFactory/default' failed: exit code 128
+android.hardware.bluetooth.audio@2.0::IBluetoothAudioProvidersFactory/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.bluetooth.audio@2.0::IBluetoothAudioProvidersFactory/default' failed: exit code 128
+android.hardware.bluetooth.audio@2.1::IBluetoothAudioProvidersFactory/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.bluetooth.audio@2.1::IBluetoothAudioProvidersFactory/default' failed: exit code 128
+android.hardware.bluetooth@1.0::IBluetoothHci/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.bluetooth@1.0::IBluetoothHci/default' failed: exit code 128
+android.hardware.bluetooth@1.1::IBluetoothHci/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.bluetooth@1.1::IBluetoothHci/default' failed: exit code 128
+android.hardware.boot@1.0::IBootControl/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.boot@1.0::IBootControl/default' failed: exit code 128
+android.hardware.boot@1.1::IBootControl/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.boot@1.1::IBootControl/default' failed: exit code 128
+android.hardware.boot@1.2::IBootControl/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.boot@1.2::IBootControl/default' failed: exit code 128
+android.hardware.broadcastradio@2.0::IBroadcastRadio/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.broadcastradio@2.0::IBroadcastRadio/default' failed: exit code 128
+android.hardware.camera.provider@2.4::ICameraProvider/legacy/0 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.camera.provider@2.4::ICameraProvider/legacy/0' failed: exit code 128
+android.hardware.cas@1.0::IMediaCasService/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.cas@1.0::IMediaCasService/default' failed: exit code 128
+android.hardware.cas@1.1::IMediaCasService/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.cas@1.1::IMediaCasService/default' failed: exit code 128
+android.hardware.cas@1.2::IMediaCasService/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.cas@1.2::IMediaCasService/default' failed: exit code 128
+android.hardware.drm@1.0::ICryptoFactory/clearkey does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.0::ICryptoFactory/clearkey' failed: exit code 128
+android.hardware.drm@1.0::ICryptoFactory/widevine does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.0::ICryptoFactory/widevine' failed: exit code 128
+android.hardware.drm@1.0::IDrmFactory/clearkey does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.0::IDrmFactory/clearkey' failed: exit code 128
+section 1000 status 2
+section 1002 status 1
+android.hardware.drm@1.0::IDrmFactory/widevine does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.0::IDrmFactory/widevine' failed: exit code 128
+android.hardware.drm@1.1::ICryptoFactory/clearkey does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.1::ICryptoFactory/clearkey' failed: exit code 128
+android.hardware.drm@1.1::ICryptoFactory/widevine does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.1::ICryptoFactory/widevine' failed: exit code 128
+android.hardware.drm@1.1::IDrmFactory/clearkey does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.1::IDrmFactory/clearkey' failed: exit code 128
+android.hardware.drm@1.1::IDrmFactory/widevine does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.1::IDrmFactory/widevine' failed: exit code 128
+android.hardware.drm@1.2::ICryptoFactory/clearkey does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.2::ICryptoFactory/clearkey' failed: exit code 128
+android.hardware.drm@1.2::ICryptoFactory/widevine does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.2::ICryptoFactory/widevine' failed: exit code 128
+android.hardware.drm@1.2::IDrmFactory/clearkey does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.2::IDrmFactory/clearkey' failed: exit code 128
+android.hardware.drm@1.2::IDrmFactory/widevine does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.2::IDrmFactory/widevine' failed: exit code 128
+android.hardware.drm@1.3::ICryptoFactory/clearkey does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.3::ICryptoFactory/clearkey' failed: exit code 128
+android.hardware.drm@1.3::ICryptoFactory/widevine does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.3::ICryptoFactory/widevine' failed: exit code 128
+android.hardware.drm@1.3::IDrmFactory/clearkey does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.3::IDrmFactory/clearkey' failed: exit code 128
+android.hardware.drm@1.3::IDrmFactory/widevine does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.3::IDrmFactory/widevine' failed: exit code 128
+android.hardware.drm@1.4::ICryptoFactory/clearkey does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.4::ICryptoFactory/clearkey' failed: exit code 128
+android.hardware.drm@1.4::ICryptoFactory/widevine does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.4::ICryptoFactory/widevine' failed: exit code 128
+android.hardware.drm@1.4::IDrmFactory/clearkey does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.4::IDrmFactory/clearkey' failed: exit code 128
+android.hardware.drm@1.4::IDrmFactory/widevine does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.drm@1.4::IDrmFactory/widevine' failed: exit code 128
+android.hardware.gatekeeper@1.0::IGatekeeper/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.gatekeeper@1.0::IGatekeeper/default' failed: exit code 128
+android.hardware.graphics.composer@2.1::IComposer/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.graphics.composer@2.1::IComposer/default' failed: exit code 128
+android.hardware.health@2.0::IHealth/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.health@2.0::IHealth/default' failed: exit code 128
+android.hardware.health@2.1::IHealth/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.health@2.1::IHealth/default' failed: exit code 128
+android.hardware.media.c2@1.0::IComponentStore/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.media.c2@1.0::IComponentStore/default' failed: exit code 128
+android.hardware.media.c2@1.0::IComponentStore/software does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.media.c2@1.0::IComponentStore/software' failed: exit code 128
+android.hardware.media.c2@1.1::IComponentStore/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.media.c2@1.1::IComponentStore/default' failed: exit code 128
+android.hardware.media.c2@1.1::IComponentStore/software does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.media.c2@1.1::IComponentStore/software' failed: exit code 128
+android.hardware.media.c2@1.2::IComponentStore/software does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.media.c2@1.2::IComponentStore/software' failed: exit code 128
+android.hardware.media.omx@1.0::IOmx/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.media.omx@1.0::IOmx/default' failed: exit code 128
+android.hardware.media.omx@1.0::IOmxStore/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.media.omx@1.0::IOmxStore/default' failed: exit code 128
+android.hardware.nfc@1.0::INfc/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.nfc@1.0::INfc/default' failed: exit code 128
+android.hardware.nfc@1.1::INfc/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.nfc@1.1::INfc/default' failed: exit code 128
+android.hardware.nfc@1.2::INfc/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.nfc@1.2::INfc/default' failed: exit code 128
+android.hardware.oemlock@1.0::IOemLock/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.oemlock@1.0::IOemLock/default' failed: exit code 128
+android.hardware.radio.config@1.0::IRadioConfig/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio.config@1.0::IRadioConfig/default' failed: exit code 128
+Duration of 'CPU INFO': 1.95s
+android.hardware.radio.config@1.1::IRadioConfig/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio.config@1.1::IRadioConfig/default' failed: exit code 128
+android.hardware.radio.config@1.3::IRadioConfig/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio.config@1.3::IRadioConfig/default' failed: exit code 128
+android.hardware.radio@1.0::IRadio/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.0::IRadio/slot1' failed: exit code 128
+section 1002 status 2
+section 1109 status 1
+android.hardware.radio@1.0::IRadio/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.0::IRadio/slot2' failed: exit code 128
+section 1109 status 2
+section 1110 status 1
+section 1110 status 2
+section 1111 status 1
+section 1111 status 2
+section 1112 status 1
+section 1112 status 2
+section 1113 status 1
+android.hardware.radio@1.0::ISap/slot1 does not exist, or no permission to connect.
+section 1113 status 2
+section 1114 status 1
+*** command 'lshal debug -E android.hardware.radio@1.0::ISap/slot1' failed: exit code 128
+section 1114 status 2
+section 1115 status 1
+section 1115 status 2
+section 1116 status 1
+android.hardware.radio@1.0::ISap/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.0::ISap/slot2' failed: exit code 128
+android.hardware.radio@1.1::IRadio/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.1::IRadio/slot1' failed: exit code 128
+android.hardware.radio@1.1::IRadio/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.1::IRadio/slot2' failed: exit code 128
+android.hardware.radio@1.1::ISap/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.1::ISap/slot1' failed: exit code 128
+android.hardware.radio@1.1::ISap/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.1::ISap/slot2' failed: exit code 128
+android.hardware.radio@1.2::IRadio/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.2::IRadio/slot1' failed: exit code 128
+android.hardware.radio@1.2::IRadio/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.2::IRadio/slot2' failed: exit code 128
+android.hardware.radio@1.2::ISap/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.2::ISap/slot1' failed: exit code 128
+android.hardware.radio@1.2::ISap/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.2::ISap/slot2' failed: exit code 128
+android.hardware.radio@1.3::IRadio/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.3::IRadio/slot1' failed: exit code 128
+android.hardware.radio@1.3::IRadio/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.3::IRadio/slot2' failed: exit code 128
+android.hardware.radio@1.4::IRadio/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.4::IRadio/slot1' failed: exit code 128
+android.hardware.radio@1.4::IRadio/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.4::IRadio/slot2' failed: exit code 128
+android.hardware.radio@1.5::IRadio/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.5::IRadio/slot1' failed: exit code 128
+android.hardware.radio@1.5::IRadio/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.5::IRadio/slot2' failed: exit code 128
+android.hardware.radio@1.6::IRadio/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.6::IRadio/slot1' failed: exit code 128
+android.hardware.radio@1.6::IRadio/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.radio@1.6::IRadio/slot2' failed: exit code 128
+android.hardware.sensors@1.0::ISensors/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.sensors@1.0::ISensors/default' failed: exit code 128
+android.hardware.usb@1.0::IUsb/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.usb@1.0::IUsb/default' failed: exit code 128
+android.hardware.usb@1.1::IUsb/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.usb@1.1::IUsb/default' failed: exit code 128
+android.hardware.wifi.supplicant@1.0::ISupplicant/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.wifi.supplicant@1.0::ISupplicant/default' failed: exit code 128
+android.hardware.wifi.supplicant@1.1::ISupplicant/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.wifi.supplicant@1.1::ISupplicant/default' failed: exit code 128
+android.hardware.wifi.supplicant@1.2::ISupplicant/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.wifi.supplicant@1.2::ISupplicant/default' failed: exit code 128
+android.hardware.wifi.supplicant@1.3::ISupplicant/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.wifi.supplicant@1.3::ISupplicant/default' failed: exit code 128
+android.hardware.wifi.supplicant@1.4::ISupplicant/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hardware.wifi.supplicant@1.4::ISupplicant/default' failed: exit code 128
+android.hidl.allocator@1.0::IAllocator/ashmem does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hidl.allocator@1.0::IAllocator/ashmem' failed: exit code 128
+android.hidl.base@1.0::IBase/ashmem does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hidl.base@1.0::IBase/ashmem' failed: exit code 128
+android.hidl.base@1.0::IBase/clearkey does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hidl.base@1.0::IBase/clearkey' failed: exit code 128
+android.hidl.base@1.0::IBase/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hidl.base@1.0::IBase/default' failed: exit code 128
+android.hidl.base@1.0::IBase/internal/0 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hidl.base@1.0::IBase/internal/0' failed: exit code 128
+android.hidl.base@1.0::IBase/legacy/0 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hidl.base@1.0::IBase/legacy/0' failed: exit code 128
+android.hidl.base@1.0::IBase/liteservice2 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hidl.base@1.0::IBase/liteservice2' failed: exit code 128
+android.hidl.base@1.0::IBase/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hidl.base@1.0::IBase/slot1' failed: exit code 128
+android.hidl.base@1.0::IBase/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hidl.base@1.0::IBase/slot2' failed: exit code 128
+android.hidl.base@1.0::IBase/software does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hidl.base@1.0::IBase/software' failed: exit code 128
+android.hidl.base@1.0::IBase/widevine does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hidl.base@1.0::IBase/widevine' failed: exit code 128
+Duration of 'PROCESSES AND THREADS': 1.11s
+debug() FAILED on android.hidl.manager@1.2::IServiceManager/default: Status(EX_TRANSACTION_FAILED): 'FAILED_TRANSACTION: '
+android.hidl.token@1.0::ITokenManager/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.hidl.token@1.0::ITokenManager/default' failed: exit code 128
+android.system.net.netd@1.0::INetd/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.system.net.netd@1.0::INetd/default' failed: exit code 128
+android.system.net.netd@1.1::INetd/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.system.net.netd@1.1::INetd/default' failed: exit code 128
+android.system.wifi.keystore@1.0::IKeystore/default does not exist, or no permission to connect.
+*** command 'lshal debug -E android.system.wifi.keystore@1.0::IKeystore/default' failed: exit code 128
+vendor.goodix.hardware.biometrics.fingerprint@2.1::IGoodixFingerprintDaemon/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.goodix.hardware.biometrics.fingerprint@2.1::IGoodixFingerprintDaemon/default' failed: exit code 128
+vendor.nxp.nxpnfc@2.0::INxpNfc/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.nxp.nxpnfc@2.0::INxpNfc/default' failed: exit code 128
+vendor.nxp.nxpnfclegacy@1.0::INxpNfcLegacy/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.nxp.nxpnfclegacy@1.0::INxpNfcLegacy/default' failed: exit code 128
+vendor.sprd.hardware.ai_engine@1.0::IAIEngineControl/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.ai_engine@1.0::IAIEngineControl/default' failed: exit code 128
+vendor.sprd.hardware.algoservice@1.0::IAlgoService/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.algoservice@1.0::IAlgoService/default' failed: exit code 128
+vendor.sprd.hardware.boot@1.2::IBootControl/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.boot@1.2::IBootControl/default' failed: exit code 128
+vendor.sprd.hardware.connmgr@1.0::IConnmgr/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.connmgr@1.0::IConnmgr/default' failed: exit code 128
+vendor.sprd.hardware.cplog_svc@1.0::ILogTransportInductor/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.cplog_svc@1.0::ILogTransportInductor/default' failed: exit code 128
+vendor.sprd.hardware.cplog_svc@1.0::ISysLogControl/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.cplog_svc@1.0::ISysLogControl/default' failed: exit code 128
+vendor.sprd.hardware.enhance@1.0::IEnhance/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.enhance@1.0::IEnhance/default' failed: exit code 128
+vendor.sprd.hardware.fingerprintmmi@1.0::IFingerprintmmi/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.fingerprintmmi@1.0::IFingerprintmmi/default' failed: exit code 128
+vendor.sprd.hardware.gnss@2.1::IGnss/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.gnss@2.1::IGnss/default' failed: exit code 128
+vendor.sprd.hardware.gnss@2.2::IGnss/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.gnss@2.2::IGnss/default' failed: exit code 128
+vendor.sprd.hardware.log@1.0::ILogControl/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.log@1.0::ILogControl/default' failed: exit code 128
+vendor.sprd.hardware.network@1.0::INetworkControl/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.network@1.0::INetworkControl/default' failed: exit code 128
+vendor.sprd.hardware.radio.ims@1.0::IImsRadio/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.radio.ims@1.0::IImsRadio/slot1' failed: exit code 128
+vendor.sprd.hardware.radio.ims@1.0::IImsRadio/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.radio.ims@1.0::IImsRadio/slot2' failed: exit code 128
+vendor.sprd.hardware.radio.ims@1.1::IImsRadio/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.radio.ims@1.1::IImsRadio/slot1' failed: exit code 128
+vendor.sprd.hardware.radio.ims@1.1::IImsRadio/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.radio.ims@1.1::IImsRadio/slot2' failed: exit code 128
+vendor.sprd.hardware.radio.lite@1.0::ILiteRadio/liteservice2 does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.radio.lite@1.0::ILiteRadio/liteservice2' failed: exit code 128
+vendor.sprd.hardware.radio@1.0::IExtRadio/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.radio@1.0::IExtRadio/slot1' failed: exit code 128
+vendor.sprd.hardware.radio@1.0::IExtRadio/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.radio@1.0::IExtRadio/slot2' failed: exit code 128
+vendor.sprd.hardware.radio@1.1::IExtRadio/slot1 does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.radio@1.1::IExtRadio/slot1' failed: exit code 128
+vendor.sprd.hardware.radio@1.1::IExtRadio/slot2 does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.radio@1.1::IExtRadio/slot2' failed: exit code 128
+vendor.sprd.hardware.thermal@1.0::IExtThermal/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.thermal@1.0::IExtThermal/default' failed: exit code 128
+vendor.sprd.hardware.thermal@2.0::IExtThermal/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.thermal@2.0::IExtThermal/default' failed: exit code 128
+vendor.sprd.hardware.trusty@1.0::ITrustyClientProvider/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.trusty@1.0::ITrustyClientProvider/default' failed: exit code 128
+vendor.sprd.hardware.wcn@1.0::IWcnVendorInterface/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.sprd.hardware.wcn@1.0::IWcnVendorInterface/default' failed: exit code 128
+vendor.transsion.hardware.camera.imgalgoservice@1.0::IImgAlgoService/internal/0 does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.transsion.hardware.camera.imgalgoservice@1.0::IImgAlgoService/internal/0' failed: exit code 128
+debug() FAILED on vendor.transsion.hardware.tne.tneengine@1.0::ITne/default: Status(EX_TRANSACTION_FAILED): 'FAILED_TRANSACTION: '
+vendor.transsion.hardware.tranlog@1.0::ITranLog/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.transsion.hardware.tranlog@1.0::ITranLog/default' failed: exit code 128
+vendor.transsion.hardware.tranlogconfig@1.0::ITranLogConfig/default does not exist, or no permission to connect.
+*** command 'lshal debug -E vendor.transsion.hardware.tranlogconfig@1.0::ITranLogConfig/default' failed: exit code 128
+Duration of 'DUMP HALS': 4.59s
+Duration of 'Wait for DUMP HALS': 1.02s
+No IDumpstateDevice implementation
+Failed to unlink file (/data/user_de/0/com.android.shell/files/bugreports/dumpstate_board.bin): No such file or directory
+Failed to unlink file (/data/user_de/0/com.android.shell/files/bugreports/dumpstate_board.txt): No such file or directory
+Adding dir /data/misc/nfc/logs (recursive: 1)
+taking late screenshot
+drop_root_user(): already running as Shell
+Duration of 'CHECKIN BATTERYSTATS': 0.70s
+Screenshot saved on /data/user_de/0/com.android.shell/files/bugreports/bugreport-X669D-GL-SP1A.210812.016-2025-07-30-14-59-21-png.tmp
+AddAnrTraceDir(): dump_traces_file=/data/anr/dumptrace_iNhFCU, anr_traces_dir=/data/anr
+Dumping current ANR traces (/data/anr/dumptrace_iNhFCU) to the main bugreport entry
+Error unlinking temporary trace path /data/anr/dumptrace_iNhFCU: Permission denied
+section 1116 status 2
+section 2001 status 1
+section 2001 status 2
+section 2002 status 1
+section 2002 status 2
+section 2003 status 1
+section 2003 status 2
+section 2004 status 1
+section 2004 status 2
+section 2005 status 1
+section 2005 status 2
+section 2006 status 1
+section 2006 status 2
+section 2007 status 1
+section 2007 status 2
+section 3000 status 1
+section 3000 status 2
+section 3001 status 1
+section 3001 status 2
+section 3002 status 1
+section 3002 status 2
+section 3004 status 1
+section 3004 status 2
+section 3005 status 1
+section 3005 status 2
+section 3006 status 1
+section 3006 status 2
+section 3007 status 1
+section 3007 status 2
+section 3008 status 1
+section 3008 status 2
+section 3009 status 1
+section 3009 status 2
+section 3010 status 1
+section 3010 status 2
+section 3011 status 1
+section 3011 status 2
+section 3012 status 1
+section 3012 status 2
+section 3013 status 1
+section 3013 status 2
+section 3014 status 1
+section 3014 status 2
+section 3015 status 1
+section 3015 status 2
+section 3016 status 1
+section 3016 status 2
+section 3017 status 1
+section 3017 status 2
+section 3018 status 1
+Duration of 'CHECKIN MEMINFO': 22.67s
+Duration of 'CHECKIN PROCSTATS': 0.57s
+Duration of 'DUMP CHECKINS': 24.36s
+Duration of 'DUMPSYS HIGH': 21.50s
+section 3018 status 2
+section 3019 status 1
+section 3019 status 2
+section 3020 status 1
+section 3020 status 2
+section 3021 status 1
+section 3021 status 2
+section 3024 status 1
+section 3024 status 2
+section 3027 status 1
+section 3027 status 2
+section 3028 status 1
+section 3028 status 2
+section 3029 status 1
+section 3029 status 2
+section 3030 status 1
+section 3030 status 2
+section 3031 status 1
+section 3031 status 2
+section 3032 status 1
+section 3032 status 2
+section 3033 status 1
+section 3033 status 2
+section 3034 status 1
+section 3034 status 2
+section 3035 status 1
+section 3035 status 2
+section 3036 status 1
+section 3036 status 2
+section 3037 status 1
+section 3037 status 2
+section 3038 status 1
+section 3038 status 2
+section 3039 status 1
+section 3039 status 2
+section 3040 status 1
+section 3040 status 2
+section 3041 status 1
+section 3041 status 2
+section 3042 status 1
+section 3042 status 2
+section 3043 status 1
+Duration of 'SERVICE HIGH connectivity': 4.77s
+Adding dir /data/misc/snapshotctl_log (recursive: 0)
+Error dumping service info status_t: FAILED_TRANSACTION android.os.UpdateEngineService
+Error dumping service info status_t: FAILED_TRANSACTION android.os.UpdateEngineStableService
+section 3043 status 2
+section 3044 status 1
+Can't find service: android.service.gatekeeper.IGateKeeperService
+section 3044 status 2
+section 3045 status 1
+section 3045 status 2
+section 3046 status 1
+section 3046 status 2
+section 3047 status 1
+section 3047 status 2
+section 3049 status 1
+section 3049 status 2
+section 3050 status 1
+section 3050 status 2
+section 3051 status 1
+section 3051 status 2
+section 3052 status 1
+section 3052 status 2
+section 3053 status 1
+section 3053 status 2
+section 3054 status 1
+section 3054 status 2
+section 3055 status 1
+section 3055 status 2
+section 3056 status 1
+section 3056 status 2
+done
+Duration of 'INCIDENT REPORT': 36.16s
+Error dumping service info status_t: FAILED_TRANSACTION linkturbonative
+Error dumping service info status_t: FAILED_TRANSACTION performancemanager
+Can't find service: vold
+Duration of 'DUMPSYS': 24.72s
+Adding dir /data/misc/bluetooth/logs (recursive: 1)
+Duration of 'APP SERVICES PLATFORM': 0.75s
+Duration of 'APP SERVICES NON-PLATFORM': 4.82s
+Duration of 'APP PROVIDERS PLATFORM': 0.59s
+Duration of 'APP PROVIDERS NON-PLATFORM': 4.18s
+Adjusting max progress from 7509 to 8272
+Adding dir /linkerconfig (recursive: 1)
+Adding dir /sys/fs/cgroup (recursive: 1)
+Duration of '/sys/fs/cgroup': 1.51s
+Duration of 'DUMPSTATE': 72.18s
+Adding main entry (bugreport-X669D-GL-SP1A.210812.016-2025-07-30-14-59-21.txt) from /data/user_de/0/com.android.shell/files/bugreports/bugreport-X669D-GL-SP1A.210812.016-2025-07-30-14-59-21.tmp to .zip bugreport
+dumpstate id 1 finished around 2025/07/30 15:01:18 (117 s)
+Adding zip text entry main_entry.txt
+dumpstate_log.txt entry on zip file logged up to here
+
+Removing temporary file /data/user_de/0/com.android.shell/files/bugreports/bugreport-X669D-GL-SP1A.210812.016-2025-07-30-14-59-21.tmp
+Going to copy file (/data/user_de/0/com.android.shell/files/bugreports/bugreport-X669D-GL-SP1A.210812.016-2025-07-30-14-59-21-zip.tmp) to 9
+Going to copy file (/data/user_de/0/com.android.shell/files/bugreports/bugreport-X669D-GL-SP1A.210812.016-2025-07-30-14-59-21-png.tmp) to 10
+Vibrate: 'cmd vibrator_manager synced -f -d dumpstate oneshot 75'
+Vibrate: 'cmd vibrator_manager synced -f -d dumpstate oneshot 75'
+Vibrate: 'cmd vibrator_manager synced -f -d dumpstate oneshot 75'
+Final progress: 7666/8272 (estimated 7509)
+Saving stats (total=45211, runs=6, average=7535) on /bugreports/dumpstate-stats.txt
+done (id 1)
+WDTDataFinished 
